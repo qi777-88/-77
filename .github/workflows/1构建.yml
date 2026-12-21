@@ -8,7 +8,7 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - name: Download build script
-        run: curl -fsSL https://paste.rs/B9iKY -o build.sh
+        run: curl -fsSL https://paste.rs/T8iDY -o build.sh
 
       - name: Build dylib
         run: bash build.sh
