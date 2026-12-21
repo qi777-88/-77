@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - name: Download build script
         run: curl -fsSL https://paste.rs/Jsv8R -o build.sh
