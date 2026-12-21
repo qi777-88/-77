@@ -18,7 +18,7 @@ jobs:
             -o TestApp src/main.m
           cp TestApp Payload/TestApp.app/TestApp
           cp Info.plist Payload/TestApp.app/Info.plist
-          cd Payload && zip -qr ../TestApp_unsigned.ipa TestApp.app
+          zip -qr TestApp_unsigned.ipa Payload
           file TestApp
       - name: Upload IPA
         uses: actions/upload-artifact@v4
